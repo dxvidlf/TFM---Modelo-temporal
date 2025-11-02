@@ -1,0 +1,6 @@
+bs4==0.0.2
+pyautogui==0.9.54
+pandas==2.3.2
+matplotlib==3.10.6
+scipy==1.16.2
+scikit-optimize==0.10.2
